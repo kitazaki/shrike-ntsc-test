@@ -1,0 +1,12 @@
+# Pins for ntsc_test.v (open-shrike flow, see docs/reference.pcf there)
+
+# 50 MHz on-chip oscillator
+set_io clk W0
+set_io clk_en OSC_CTRL_EN
+
+# Composite DAC outputs (header pins F0 / F1)
+set_io base  GPIO0 -drive 2x
+set_io video GPIO1 -drive 2x
+
+# On-board FPGA LED
+set_io led GPIO16
